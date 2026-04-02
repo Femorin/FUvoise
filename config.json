@@ -1,0 +1,1 @@
+{"input_device": 11, "output_device": 16, "monitor_device": null, "monitor_enabled": false, "gains": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "hotkey": "F9", "bypass": true, "pitch_shift": 0.0, "formant_shift": 6.0, "low_cut": 20.0, "high_shelf": 0.0, "vst_path": "", "gate_threshold": -100.0}

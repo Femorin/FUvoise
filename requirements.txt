@@ -1,0 +1,8 @@
+PyQt6
+sounddevice
+numpy
+scipy
+keyboard
+pedalboard
+pyinstaller
+pywin32
